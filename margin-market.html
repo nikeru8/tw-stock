@@ -62,4 +62,4 @@ document.getElementById('tb').onclick=e=>{const tr=e.target.closest('tr');if(!tr
 document.getElementById('note').textContent=`判定規則（機械、不看事後感覺）：維持率低於門檻、且是前後約 60 個交易日內最低的那天算一次低點；之後 60 個交易日內，加權指數沒有再跌破當天收盤 ${D.relapse}% 以上 → O 是底，否則 X。不到 60 天的標 ?。注意：這份 FinMind 數列的水位比常見的財經圖表高約 5～15 個百分點（例：2020/3 這裡最低 136.8%，別家圖是 123%），是計算口徑不同，所以門檻要用這頁自己的歷史來看，不能直接套別處的 130%／140%。2020-03-24 的單日 92.6% 是資料錯誤，已剔除。`;
 setTh(150);chart.timeScale().fitContent();
 addEventListener('resize',()=>chart.applyOptions({width:document.getElementById('c0').clientWidth}));
-</script></body></html>
+</script><script>(function(){try{var k='sv_t:'+location.pathname,n=Date.now();if(n-(+sessionStorage.getItem(k)||0)<216e5)return;sessionStorage.setItem(k,n);(new Image).src='https://pv-tw-charts.pages.dev/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'')}catch(e){}})();</script></body></html>

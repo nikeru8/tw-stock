@@ -84,4 +84,4 @@ addEventListener('resize',()=>C.forEach((c,i)=>c.applyOptions({width:document.ge
 (()=>{let base=null;const sig=r=>(r.headers.get('etag')||'')+(r.headers.get('last-modified')||'');
 setInterval(()=>fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{const s=sig(r);if(!s)return;if(base===null)base=s;else if(s!==base)location.reload()}).catch(()=>{}),60000);
 fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>{base=sig(r)||null}).catch(()=>{})})();
-</script></body></html>
+</script><script>(function(){try{var k='sv_t:'+location.pathname,n=Date.now();if(n-(+sessionStorage.getItem(k)||0)<216e5)return;sessionStorage.setItem(k,n);(new Image).src='https://pv-tw-charts.pages.dev/c?h='+encodeURIComponent(location.hostname)+'&p='+encodeURIComponent(location.pathname)+'&r='+encodeURIComponent(document.referrer||'')}catch(e){}})();</script></body></html>
